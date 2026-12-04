@@ -56,12 +56,12 @@
     "touch-interaction"
   ],
   "repository": "https://github.com/benjamineruvieru/rn-text-touch-highlight",
-  "author": "Benjamin <inbox@benjamineruvieru.com> (https://www.benjamineruvieru.com)",
+  "author": "Benjamin Eruvieru <benjamineruvieru@gmail.com> (https://www.benjamineruvieru.com.ng)",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/benjamineruvieru/rn-text-touch-highlight/issues"
   },
-  "homepage": "https://docs.benjamineruvieru.com/docs/rn-text-touch-highlight",
+  "homepage": "https://docs.benjamineruvieru.com.ng/docs/rn-text-touch-highlight",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },

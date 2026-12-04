@@ -38,7 +38,7 @@ yarn add rn-text-touch-highlight
 
 ## Documentation
 
-The docs can be found here: [https://docs.benjamineruvieru.com/rn-text-touch-highlight](https://docs.benjamineruvieru.com/rn-text-touch-highlight)
+The docs can be found here: [https://docs.benjamineruvieru.com.ng/docs/rn-text-touch-highlight](https://docs.benjamineruvieru.com.ng/docs/rn-text-touch-highlight)
 
 ## Usage
 
